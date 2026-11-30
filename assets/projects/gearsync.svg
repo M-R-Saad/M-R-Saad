@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260" role="img" aria-labelledby="t">
+<title id="t">GearSync — Vehicle Service Management. Three-role JavaFX desktop app with in-app messaging, parts inventory and PDF invoices.</title>
+<style>
+.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif}
+.mono{font-family:'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace}
+.fu{animation:fu .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.spin.r{animation-direction:reverse;animation-duration:55s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+}
+
+.blob{animation:blob 12s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes blob{to{transform:translate(-210px,60px) scale(1.3)}}
+.sh{animation:sh 7s ease-in-out infinite}
+@keyframes sh{0%,60%{transform:translateX(-300px) skewX(-20deg)}100%{transform:translateX(800px) skewX(-20deg)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.8}to{transform:scale(3.2);opacity:0}}
+.ic{transform-box:fill-box;transform-origin:center;animation:float 4s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-4px) rotate(-4deg)}}
+</style>
+<defs>
+  <linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#f87171"/></linearGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#f87171" stop-opacity=".15"/><stop offset="1" stop-color="#f87171"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <linearGradient id="shg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="45"/></filter>
+  <filter id="ish" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#f59e0b" flood-opacity=".55"/></filter>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+  <clipPath id="cl"><rect width="600" height="260" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#cl)">
+  <rect width="600" height="260" fill="#0d1117"/>
+  <rect width="600" height="260" fill="url(#grid)"/>
+  <g filter="url(#blur)" opacity=".5">
+    <circle class="blob" cx="540" cy="20" r="110" fill="#f59e0b"/>
+    <circle cx="150" cy="300" r="90" fill="#f87171" fill-opacity=".6"/>
+  </g>
+  <rect class="sh" x="0" y="-20" width="160" height="300" fill="url(#shg)"/>
+  <g class="ic">
+    <rect x="32" y="30" width="56" height="56" rx="15" fill="url(#ig)" filter="url(#ish)"/>
+    <rect x="32.5" y="30.5" width="55" height="55" rx="14.5" fill="none" stroke="#fff" stroke-opacity=".25"/>
+    <text class="sans" x="60" y="68.5" font-size="27" font-weight="800" fill="#fff" text-anchor="middle">G</text>
+  </g>
+  <text class="mono fu" x="106" y="52" font-size="12.5" letter-spacing="2" fill="#f87171" style="animation-delay:.1s">VEHICLE SERVICE MANAGEMENT</text>
+  <text class="sans fu" x="105" y="85" font-size="29" font-weight="800" fill="#ffffff" style="animation-delay:.25s">GearSync</text>
+  <g>
+    <rect x="467.1" y="30" width="100.9" height="28" rx="14" fill="#67e8f9" fill-opacity=".1" stroke="#67e8f9" stroke-opacity=".5"/>
+    <circle class="pulse" cx="484.1" cy="44" r="4" fill="#67e8f9"/>
+    <circle cx="484.1" cy="44" r="4" fill="#67e8f9"/>
+    <text class="mono" x="496.1" y="48.5" font-size="12" letter-spacing="1.5" font-weight="700" fill="#67e8f9">SHIPPED</text>
+  </g>
+  <text class="sans fu" x="32" y="136" font-size="16.5" fill="#c9d1d9" style="animation-delay:0.45s">Three-role JavaFX desktop app with in-app</text><text class="sans fu" x="32" y="161" font-size="16.5" fill="#c9d1d9" style="animation-delay:0.55s">messaging, parts inventory and PDF invoices.</text>
+  <g class="fu" style="animation-delay:0.70s"><rect x="32.0" y="196" width="93.5" height="30" rx="9" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".45"/><text class="mono" x="78.8" y="215.5" font-size="12.5" fill="#e5e7eb" text-anchor="middle">Messaging</text></g><g class="fu" style="animation-delay:0.80s"><rect x="135.5" y="196" width="93.5" height="30" rx="9" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".45"/><text class="mono" x="182.2" y="215.5" font-size="12.5" fill="#e5e7eb" text-anchor="middle">Inventory</text></g><g class="fu" style="animation-delay:0.90s"><rect x="239.0" y="196" width="86.0" height="30" rx="9" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".45"/><text class="mono" x="282.0" y="215.5" font-size="12.5" fill="#e5e7eb" text-anchor="middle">Invoices</text></g>
+</g>
+<rect x="1" y="1" width="598" height="258" rx="17" fill="none" stroke="url(#bd)" stroke-width="2"/>
+</svg>

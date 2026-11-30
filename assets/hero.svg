@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="t">
+<title id="t">Muhaiminul Rashid Shad — Full-Stack Developer · ML Researcher · CS Grad Student</title>
+<style>
+.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, Arial, sans-serif}
+.mono{font-family:'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', 'Courier New', monospace}
+.fu{animation:fu .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.spin.r{animation-direction:reverse;animation-duration:55s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important}
+}
+
+.b1{animation:b1 16s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.b2{animation:b2 19s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.b3{animation:b3 13s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes b1{to{transform:translate(220px,70px) scale(1.25)}}
+@keyframes b2{to{transform:translate(-260px,-60px) scale(.85)}}
+@keyframes b3{to{transform:translate(-120px,120px) scale(1.3)}}
+.p{opacity:0;animation-name:rise;animation-timing-function:linear;animation-iteration-count:infinite}
+@keyframes rise{0%{opacity:0;transform:translateY(0)}20%{opacity:.9}100%{opacity:0;transform:translateY(-170px)}}
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a1f"/><stop offset="1" stop-color="#140a2e"/></linearGradient>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".07"/></pattern>
+  <clipPath id="card"><rect width="1000" height="320" rx="24"/></clipPath>
+  <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="220" y1="0" x2="780" y2="0" spreadMethod="repeat"><stop offset="0.000" stop-color="#818cf8"/><stop offset="0.250" stop-color="#c084fc"/><stop offset="0.500" stop-color="#f0abfc"/><stop offset="0.750" stop-color="#22d3ee"/><stop offset="1.000" stop-color="#818cf8"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="560 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".15"/><stop offset="1" stop-color="#22d3ee"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="6s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1000" height="320" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".75">
+    <circle class="b1" cx="180" cy="70" r="150" fill="#6366f1"/>
+    <circle class="b2" cx="820" cy="250" r="160" fill="#a855f7"/>
+    <circle class="b3" cx="600" cy="20" r="110" fill="#06b6d4" fill-opacity=".7"/>
+  </g>
+  <rect width="1000" height="320" fill="url(#dots)"/>
+  <circle class="spin" cx="905" cy="62" r="88" fill="none" stroke="#a5b4fc" stroke-opacity=".22" stroke-dasharray="3 9"/>
+  <circle class="spin r" cx="905" cy="62" r="58" fill="none" stroke="#67e8f9" stroke-opacity=".18" stroke-dasharray="14 10"/>
+  <circle class="spin r" cx="88" cy="276" r="70" fill="none" stroke="#c084fc" stroke-opacity=".2" stroke-dasharray="2 7"/>
+  <circle class="p" cx="331" cy="169" r="0.9" fill="#67e8f9" style="animation-duration:6.5s;animation-delay:-7.0s"/><circle class="p" cx="579" cy="313" r="1.2" fill="#a5b4fc" style="animation-duration:6.3s;animation-delay:-5.6s"/><circle class="p" cx="251" cy="245" r="0.9" fill="#c084fc" style="animation-duration:11.8s;animation-delay:-1.6s"/><circle class="p" cx="625" cy="251" r="0.9" fill="#c084fc" style="animation-duration:10.0s;animation-delay:-5.2s"/><circle class="p" cx="65" cy="303" r="1.5" fill="#67e8f9" style="animation-duration:8.9s;animation-delay:-7.0s"/><circle class="p" cx="558" cy="270" r="0.9" fill="#67e8f9" style="animation-duration:10.1s;animation-delay:-8.3s"/><circle class="p" cx="114" cy="275" r="0.9" fill="#ffffff" style="animation-duration:10.3s;animation-delay:-6.5s"/><circle class="p" cx="766" cy="228" r="2.0" fill="#c084fc" style="animation-duration:8.5s;animation-delay:-3.2s"/><circle class="p" cx="691" cy="186" r="1.5" fill="#ffffff" style="animation-duration:9.7s;animation-delay:-11.4s"/><circle class="p" cx="296" cy="326" r="0.9" fill="#67e8f9" style="animation-duration:9.6s;animation-delay:-2.1s"/><circle class="p" cx="166" cy="233" r="0.9" fill="#67e8f9" style="animation-duration:12.7s;animation-delay:-1.0s"/><circle class="p" cx="347" cy="207" r="2.0" fill="#a5b4fc" style="animation-duration:10.1s;animation-delay:-5.9s"/><circle class="p" cx="927" cy="230" r="0.9" fill="#ffffff" style="animation-duration:6.4s;animation-delay:-9.1s"/><circle class="p" cx="293" cy="213" r="1.5" fill="#c084fc" style="animation-duration:6.2s;animation-delay:-6.0s"/><circle class="p" cx="606" cy="234" r="1.2" fill="#c084fc" style="animation-duration:11.4s;animation-delay:-1.7s"/><circle class="p" cx="402" cy="314" r="2.0" fill="#67e8f9" style="animation-duration:6.6s;animation-delay:-5.8s"/><circle class="p" cx="868" cy="296" r="1.5" fill="#ffffff" style="animation-duration:10.9s;animation-delay:-12.8s"/><circle class="p" cx="939" cy="169" r="1.2" fill="#a5b4fc" style="animation-duration:7.1s;animation-delay:-8.6s"/><circle class="p" cx="486" cy="252" r="1.5" fill="#67e8f9" style="animation-duration:8.0s;animation-delay:-1.9s"/><circle class="p" cx="605" cy="201" r="1.2" fill="#a5b4fc" style="animation-duration:10.8s;animation-delay:-6.7s"/><circle class="p" cx="458" cy="305" r="2.0" fill="#ffffff" style="animation-duration:8.8s;animation-delay:-5.1s"/><circle class="p" cx="629" cy="152" r="0.9" fill="#a5b4fc" style="animation-duration:12.9s;animation-delay:-5.7s"/><circle class="p" cx="346" cy="150" r="0.9" fill="#67e8f9" style="animation-duration:10.0s;animation-delay:-7.0s"/><circle class="p" cx="609" cy="153" r="1.2" fill="#67e8f9" style="animation-duration:10.3s;animation-delay:-1.9s"/><circle class="p" cx="937" cy="254" r="2.0" fill="#ffffff" style="animation-duration:6.9s;animation-delay:-11.0s"/><circle class="p" cx="481" cy="199" r="1.2" fill="#67e8f9" style="animation-duration:6.7s;animation-delay:-4.5s"/><circle class="p" cx="479" cy="271" r="0.9" fill="#67e8f9" style="animation-duration:7.4s;animation-delay:-12.4s"/><circle class="p" cx="161" cy="243" r="0.9" fill="#a5b4fc" style="animation-duration:11.3s;animation-delay:-3.9s"/><circle class="p" cx="688" cy="190" r="1.5" fill="#c084fc" style="animation-duration:12.4s;animation-delay:-4.6s"/><circle class="p" cx="531" cy="288" r="1.5" fill="#c084fc" style="animation-duration:10.5s;animation-delay:-8.0s"/><circle class="p" cx="794" cy="295" r="1.2" fill="#a5b4fc" style="animation-duration:7.4s;animation-delay:-6.4s"/><circle class="p" cx="970" cy="290" r="2.0" fill="#67e8f9" style="animation-duration:7.8s;animation-delay:-9.0s"/><circle class="p" cx="449" cy="318" r="1.5" fill="#c084fc" style="animation-duration:12.7s;animation-delay:-4.7s"/><circle class="p" cx="118" cy="229" r="1.5" fill="#a5b4fc" style="animation-duration:7.4s;animation-delay:-8.1s"/>
+  <text class="mono fu" x="500.0" y="104" font-size="15" letter-spacing="5" fill="#67e8f9" text-anchor="middle" style="animation-delay:.15s">HELLO, WORLD — I'M</text>
+  <g class="fu" style="animation-delay:.4s">
+    <text class="sans" x="500.0" y="170" font-size="56" font-weight="800" fill="url(#name)" text-anchor="middle" filter="url(#glow)" opacity=".55">Muhaiminul Rashid Shad</text>
+    <text class="sans" x="500.0" y="170" font-size="56" font-weight="800" fill="url(#name)" text-anchor="middle">Muhaiminul Rashid Shad</text>
+  </g>
+  <text class="sans fu" x="500.0" y="214" font-size="19" fill="#c7c9e8" text-anchor="middle" style="animation-delay:.8s">Full-Stack Developer  <tspan fill="#818cf8">◆</tspan>  ML Researcher  <tspan fill="#c084fc">◆</tspan>  CS Grad Student</text>
+  <g class="fu" style="animation-delay:1.30s"><rect x="256.7" y="244" width="61.2" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="url(#bd)" stroke-width="1"/><text class="mono" x="287.3" y="264" font-size="13" fill="#d4d4f7" text-anchor="middle">MERN</text></g><g class="fu" style="animation-delay:1.42s"><rect x="329.9" y="244" width="84.6" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="url(#bd)" stroke-width="1"/><text class="mono" x="372.2" y="264" font-size="13" fill="#d4d4f7" text-anchor="middle">Next.js</text></g><g class="fu" style="animation-delay:1.54s"><rect x="426.5" y="244" width="76.8" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="url(#bd)" stroke-width="1"/><text class="mono" x="464.9" y="264" font-size="13" fill="#d4d4f7" text-anchor="middle">Django</text></g><g class="fu" style="animation-delay:1.66s"><rect x="515.3" y="244" width="84.6" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="url(#bd)" stroke-width="1"/><text class="mono" x="557.6" y="264" font-size="13" fill="#d4d4f7" text-anchor="middle">PyTorch</text></g><g class="fu" style="animation-delay:1.78s"><rect x="611.9" y="244" width="131.4" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="url(#bd)" stroke-width="1"/><text class="mono" x="677.6" y="264" font-size="13" fill="#d4d4f7" text-anchor="middle">Deep Learning</text></g>
+</g>
+<rect x=".75" y=".75" width="998.5" height="318.5" rx="24" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="10" viewBox="0 0 1000 10" aria-hidden="true">
+<style>
+.mv{animation:mv 4.5s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes mv{from{transform:translateX(-260px)}to{transform:translateX(1060px)}}
+@media (prefers-reduced-motion: reduce){.mv{animation:none;transform:translateX(400.0px)}}
+</style>
+<defs>
+  <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#6366f1" stop-opacity="0"/><stop offset=".5" stop-color="#8b5cf6" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  <linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#e0e7ff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="gl"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect y="4" width="1000" height="2" rx="1" fill="url(#l)"/>
+<g class="mv"><rect y="3" width="200" height="4" rx="2" fill="url(#h)" filter="url(#gl)"/><rect y="4.25" width="200" height="1.5" fill="url(#h)"/></g>
+</svg>
